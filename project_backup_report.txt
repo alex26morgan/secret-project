@@ -3,6 +3,9 @@ BACKUP REPORT
 Backup Status: Completed
 Project Version: 1.2
 
+Backup Status: Completed
+Project Version: 1.3
+
 The latest backup does not contain
 the original secret.
 
