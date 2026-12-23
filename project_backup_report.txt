@@ -1,0 +1,10 @@
+BACKUP REPORT
+
+Backup Status: Completed
+Project Version: 1.2
+
+The latest backup does not contain
+the original secret.
+
+Previous records may contain
+different information.
